@@ -12,4 +12,8 @@ if ($_SESSION["isloggin"] != "login") {
 
 <h1>Halaman Dashboard</h1>
 
+<p>Selamat datang di halaman dashboard!</p>
+
+<p>fitur 1</p>
+
 <a href="logout.php">Logout</a>
